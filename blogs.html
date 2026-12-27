@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+
+<html data-theme="light" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="SEO blog samples by Pragati Pandey, with keywords, meta data and image alt text shown." name="description"/>
+<title>Blog Samples | Pragati Pandey</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="styles.css" rel="stylesheet"/>
+</head>
+<body>
+<nav class="navbar">
+<div class="nav-container">
+<a class="nav-logo" href="index.html">Pragati Pandey</a>
+<button aria-label="Menu" class="nav-toggle" id="navToggle">
+<span></span><span></span><span></span>
+</button>
+<ul class="nav-menu" id="navMenu">
+<li><a class="nav-link" href="index.html">Home</a></li>
+<li><a class="nav-link active" href="blogs.html">Blog Samples</a></li>
+<li><a class="nav-link" href="seo-writing.html">SEO Writing</a></li>
+<li><a class="nav-link" href="case-study.html">SEO Case Studies</a></li>
+<li><a class="nav-link" href="products.html">Product Descriptions</a></li>
+</ul>
+<button class="theme-toggle-desktop" id="themeToggle">Dark Mode</button>
+</div>
+</nav>
+<main class="sample-page" style="padding:3rem 0 4rem"><div class="container"><a class="back-link" href="index.html">← Back to Portfolio</a><h1>Blog Samples</h1><p class="lede">The sample opens with its SEO details: focus keywords, meta title, meta description, slug, tags and image alt text.</p><div class="expertise-grid">
+
+
+<a class="expertise-card" href="samples/sample-app-store-screenshots.html"><h3>How to Generate App Store Screenshots</h3><p>Learn how to create beautiful and polished app store screenshots using an iPhone screenshot template in AppLaunchpad, step by step.</p><span class="card-cta">SaaS. Keyword: app store screenshots →</span></a>
+</div></div></main>
+<footer class="footer">
+<div class="footer-container">
+<p>© 2026 Pragati Pandey. All rights reserved.</p>
+<button class="email-btn" onclick="window.location.href='mailto:celestialdraco6@gmail.com'">
+                Email Me
+            </button>
+<div class="footer-links">
+<a href="https://www.linkedin.com/in/pragati-pandey-0b9a301a8/" rel="noopener" target="_blank">LinkedIn Profile</a>
+</div>
+</div>
+</footer>
+<script>
+        document.getElementById('navToggle').addEventListener('click', () => {
+            document.getElementById('navMenu').classList.toggle('active');
+        });
+        const themeToggle = document.getElementById('themeToggle');
+        const currentTheme = localStorage.getItem('theme') || 'light';
+        if (currentTheme === 'dark') {
+            document.documentElement.setAttribute('data-theme', 'dark');
+            themeToggle.textContent = 'Light Mode';
+        }
+        themeToggle.addEventListener('click', () => {
+            if (document.documentElement.getAttribute('data-theme') === 'dark') {
+                document.documentElement.setAttribute('data-theme', 'light');
+                themeToggle.textContent = 'Dark Mode';
+                localStorage.setItem('theme', 'light');
+            } else {
+                document.documentElement.setAttribute('data-theme', 'dark');
+                themeToggle.textContent = 'Light Mode';
+                localStorage.setItem('theme', 'dark');
+            }
+        });
+    </script>
+</body>
+</html>
