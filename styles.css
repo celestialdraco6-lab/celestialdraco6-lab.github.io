@@ -251,3 +251,8 @@ a { color: inherit; }
     .nav-toggle { display: flex; flex-direction: column; gap: 5px; }
     .nav-toggle span { background: var(--text-primary); width: 26px; height: 2.5px; border-radius: 2px; display: block; }
 }
+
+/* REVAMP */
+body,[data-theme="light"] body{background:#fbf9fe;color:#2a1d3d}.navbar{background:#d8c8ee!important}.nav-link,.nav-logo{color:#2e1a47!important}.page-header,.hero{background:#d8c8ee!important}h1,h2,h3{color:#2e1a47}footer,.footer{background:#2e1a47!important}.btn-primary{background:#c2185b!important;color:#fff!important}.theme-toggle-desktop,#themeToggle{display:none!important}
+:root{--primary-gold:#c2185b;--gold:#c2185b;--sage:#6b3fa0;--sage-green:#6b3fa0;--blush:#d8c8ee;--rose:#d8c8ee}
+:root,[data-theme="light"],[data-theme="dark"]{--bg-primary:#FBF9FE;--bg-secondary:#EFE7FA;--bg-card:#FFFFFF;--text-primary:#2E1A47;--text-secondary:#47375E;--text-muted:#6F6385;--sage:#6B3FA0;--sage-light:#D8C8EE;--blush:#D8C8EE;--blush-dark:#B79FDD;--gold:#C2185B;--gold-dark:#A3155A;--border-color:#E3D8F3;--navbar-bg:#D8C8EE}
